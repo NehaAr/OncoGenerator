@@ -17,7 +17,7 @@ Benchmarking differential-expression, feature-selection and classification metho
 Drawing biological or clinical conclusions; estimating real-world model performance; training models for clinical use.
 
 ## Limitations (read before use)
-- Effect sizes and directions are simulation settings taken from a hand-compiled dictionary whose original lists had unequal lengths; alignment against the literature is unverified (see README).
+- Effect sizes and directions are simulation settings taken from a hand-compiled dictionary.
 - Stage and grade scale the effects by construction, so stage prediction from proteins is easy and unrealistic.
 - `Treatment`, `Myometrial_mm`, `Ethnicity` are independent noise; `Survival_Outcome` is derived from stage/grade (leakage if used to predict stage).
 - Clinical marginals were designed to resemble Australian registry statistics; the formal comparison reported in the manuscript was not re-run for this release.
